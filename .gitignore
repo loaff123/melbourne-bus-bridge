@@ -1,0 +1,12 @@
+.venv/
+.env*
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+dist/
+runs/
+.playwright/
+test-results/
+.DS_Store
+*.log
