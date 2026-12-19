@@ -1,35 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { toy } from '../src/core/toy.js';
+import { toy, toyClosed as closed, toyService as service, toyRiders as waves } from '../src/core/toy.js';
 import { simulate } from '../src/core/sim.js';
 import {
   busiestFirst, dispatch, dispatchDuties, initialTravel, legalPlans, optimise
 } from '../src/core/planner.js';
 
-// Keep both sides of line 1, the walk B–F, and the indirect F–G–H–D tram.
-const closed = { ...toy, trips: toy.trips.flatMap(t => {
-  if (t.route !== '1') return t;
-  const k = t.calls[0].stop === 'A' ? 3 : 2;
-  return [{ ...t, calls: t.calls.slice(0, k) }, { ...t, id: t.id + '-2', calls: t.calls.slice(k) }];
-}) };
 const t0 = toy.meta.start;
 const east = seconds => ({ route: 'east', dep: t0 + seconds });
 const west = seconds => ({ route: 'west', dep: t0 + seconds });
-const service = {
-  starts: ['C', 'D'], capacity: 1, dwell: 20, turnaround: 60, cycles: 2,
-  slots: [120, 180, 480].map(n => t0 + n),
-  routes: [
-    { id: 'east', stops: ['C', 'D'], times: [120] },
-    { id: 'west', stops: ['D', 'C'], times: [120] }
-  ]
-};
 const rider = (id, from, start, deadline) => ({
   id, from, to: from === 'C' ? 'D' : 'C', start: t0 + start, deadline: t0 + deadline
 });
-const waves = ['C', 'D'].flatMap(from => [
-  rider(from + '1', from, 100, 300), rider(from + '2', from, 420, 680)
-]);
-
 test('every legal two-bus plan and exact optimum match an independent seat calculation', () => {
   // Exhaustive hand oracle. Only direct buses can meet either deadline.
   // C–D positioning takes 115s plus 20s dwell, ruling out cross-dispatch at +120.

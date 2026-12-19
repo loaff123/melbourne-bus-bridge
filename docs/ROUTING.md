@@ -1,6 +1,6 @@
 # Earliest arrival
 
-Run `node --test tests/router.test.js` from the project root. The last test checks the published trip IDs and stop sequences below. To change the query, use this example with Node.js in the same directory.
+Run `node --test tests/router.test.js` from the project root. The Southern Cross test checks the published trip IDs and stop sequences below. To change the query, use this example with Node.js in the same directory.
 
 ```sh
 node --input-type=module <<'JS'
