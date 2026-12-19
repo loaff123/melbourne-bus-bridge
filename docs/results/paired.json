@@ -1,0 +1,2707 @@
+{
+  "feedSHA256": "c5897b73678d07e6730657662e17a54110fa025b4850966169b2cfada4c776f0",
+  "serviceDate": "2026-12-22",
+  "capacity": 24,
+  "planner": {
+    "evaluated": 12,
+    "total": 256,
+    "exact": false
+  },
+  "dispatches": {
+    "normal": null,
+    "closure": null,
+    "busiest": [
+      {
+        "route": "north",
+        "dep": 25920
+      },
+      {
+        "route": "north",
+        "dep": 26160
+      }
+    ],
+    "optimised": [
+      {
+        "route": "express",
+        "dep": 25920
+      },
+      {
+        "route": "south",
+        "dep": 25920
+      }
+    ],
+    "visitor": [
+      {
+        "route": "north",
+        "dep": 26400
+      },
+      {
+        "route": "south",
+        "dep": 26640
+      }
+    ]
+  },
+  "demo": {
+    "seed": 11,
+    "delaySeed": 19,
+    "profile": "peak",
+    "count": 120,
+    "policies": {
+      "normal": {
+        "onTime": 99,
+        "arrived": 119,
+        "waiting": 1,
+        "meanWait": 378.7583333333333,
+        "worstWait": 1053.6,
+        "worstStop": "19497"
+      },
+      "closure": {
+        "onTime": 12,
+        "arrived": 118,
+        "waiting": 1,
+        "meanWait": 515.1916666666667,
+        "worstWait": 1188.25,
+        "worstStop": "18055"
+      },
+      "busiest": {
+        "onTime": 56,
+        "arrived": 118,
+        "waiting": 1,
+        "meanWait": 419.85,
+        "worstWait": 789.8571428571429,
+        "worstStop": "19686"
+      },
+      "optimised": {
+        "onTime": 52,
+        "arrived": 118,
+        "waiting": 1,
+        "meanWait": 532.925,
+        "worstWait": 1217,
+        "worstStop": "19693"
+      },
+      "visitor": {
+        "onTime": 19,
+        "arrived": 118,
+        "waiting": 1,
+        "meanWait": 600.8666666666667,
+        "worstWait": 868.25,
+        "worstStop": "18055"
+      }
+    }
+  },
+  "tradeoff": {
+    "settings": {
+      "seed": 10001,
+      "delaySeed": 90001,
+      "profile": "peak",
+      "count": 120
+    },
+    "baseline": "busiest",
+    "stop": "19685",
+    "total": 46,
+    "before": 39,
+    "after": 13,
+    "overallBefore": 51,
+    "overallAfter": 53
+  },
+  "strata": {
+    "all": {
+      "pairs": 30,
+      "byPolicy": {
+        "normal": {
+          "onTime": {
+            "min": 91,
+            "p10": 93,
+            "p50": 100,
+            "p90": 116,
+            "max": 118,
+            "mean": 103.567
+          },
+          "arrived": {
+            "min": 105,
+            "p10": 106,
+            "p50": 117,
+            "p90": 119,
+            "max": 119,
+            "mean": 115.033
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 2,
+            "p90": 7,
+            "max": 10,
+            "mean": 2.933
+          },
+          "meanWait": {
+            "min": 297.025,
+            "p10": 301.18333333333334,
+            "p50": 331.675,
+            "p90": 409.4583333333333,
+            "max": 418.4583333333333,
+            "mean": 341.128
+          },
+          "worstWait": {
+            "min": 386.6666666666667,
+            "p10": 436.5,
+            "p50": 607,
+            "p90": 1011.75,
+            "max": 1581,
+            "mean": 714.209
+          }
+        },
+        "closure": {
+          "onTime": {
+            "min": 5,
+            "p10": 6,
+            "p50": 13,
+            "p90": 60,
+            "max": 63,
+            "mean": 26.133
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 99,
+            "p50": 115,
+            "p90": 119,
+            "max": 119,
+            "mean": 111.3
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 3,
+            "p90": 13,
+            "max": 16,
+            "mean": 5.3
+          },
+          "meanWait": {
+            "min": 351.05,
+            "p10": 365.0416666666667,
+            "p50": 447.39166666666665,
+            "p90": 563.9416666666667,
+            "max": 641.6166666666667,
+            "mean": 469.034
+          },
+          "worstWait": {
+            "min": 737.3333333333334,
+            "p10": 751.0909090909091,
+            "p50": 999.3333333333334,
+            "p90": 1362,
+            "max": 1432.5,
+            "mean": 1046.07
+          }
+        },
+        "busiest": {
+          "onTime": {
+            "min": 16,
+            "p10": 16,
+            "p50": 54,
+            "p90": 80,
+            "max": 87,
+            "mean": 51.567
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 99,
+            "p50": 115,
+            "p90": 119,
+            "max": 119,
+            "mean": 111.3
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 3,
+            "p90": 13,
+            "max": 16,
+            "mean": 5.3
+          },
+          "meanWait": {
+            "min": 334.84166666666664,
+            "p10": 354.5,
+            "p50": 417.1333333333333,
+            "p90": 487.025,
+            "max": 530.4416666666667,
+            "mean": 421.395
+          },
+          "worstWait": {
+            "min": 720,
+            "p10": 751.0909090909091,
+            "p50": 889.6666666666666,
+            "p90": 1236.1,
+            "max": 1495.5,
+            "mean": 965.781
+          }
+        },
+        "optimised": {
+          "onTime": {
+            "min": 14,
+            "p10": 15,
+            "p50": 51,
+            "p90": 93,
+            "max": 95,
+            "mean": 53.3
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 99,
+            "p50": 115,
+            "p90": 119,
+            "max": 119,
+            "mean": 111.3
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 3,
+            "p90": 13,
+            "max": 16,
+            "mean": 5.3
+          },
+          "meanWait": {
+            "min": 355.69166666666666,
+            "p10": 375.03333333333336,
+            "p50": 457.5833333333333,
+            "p90": 520.875,
+            "max": 576.3583333333333,
+            "mean": 457.094
+          },
+          "worstWait": {
+            "min": 689.8,
+            "p10": 737.3333333333334,
+            "p50": 1124.3,
+            "p90": 1307.5,
+            "max": 1755,
+            "mean": 1097.805
+          }
+        },
+        "visitor": {
+          "onTime": {
+            "min": 13,
+            "p10": 15,
+            "p50": 23,
+            "p90": 75,
+            "max": 85,
+            "mean": 38.233
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 99,
+            "p50": 115,
+            "p90": 119,
+            "max": 119,
+            "mean": 111.3
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 3,
+            "p90": 13,
+            "max": 16,
+            "mean": 5.3
+          },
+          "meanWait": {
+            "min": 371.84166666666664,
+            "p10": 401.225,
+            "p50": 481.275,
+            "p90": 608.4083333333333,
+            "max": 682.4916666666667,
+            "mean": 505.844
+          },
+          "worstWait": {
+            "min": 749.75,
+            "p10": 770,
+            "p50": 927.25,
+            "p90": 1051.6,
+            "max": 1307.5,
+            "mean": 937.311
+          }
+        }
+      },
+      "optimisedMinus": {
+        "normal": {
+          "onTimeDelta": {
+            "min": -92,
+            "p10": -85,
+            "p50": -48,
+            "p90": -21,
+            "max": -18,
+            "mean": -50.267
+          },
+          "wins": 0,
+          "losses": 30,
+          "ties": 0,
+          "worst": {
+            "seed": 10017,
+            "delaySeed": 90017,
+            "profile": "dispersed"
+          }
+        },
+        "closure": {
+          "onTimeDelta": {
+            "min": 3,
+            "p10": 7,
+            "p50": 31,
+            "p90": 44,
+            "max": 48,
+            "mean": 27.167
+          },
+          "wins": 30,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10029,
+            "delaySeed": 90029,
+            "profile": "dispersed"
+          }
+        },
+        "busiest": {
+          "onTimeDelta": {
+            "min": -8,
+            "p10": -7,
+            "p50": 1,
+            "p90": 13,
+            "max": 16,
+            "mean": 1.733
+          },
+          "wins": 16,
+          "losses": 12,
+          "ties": 2,
+          "worst": {
+            "seed": 10029,
+            "delaySeed": 90029,
+            "profile": "dispersed"
+          }
+        },
+        "visitor": {
+          "onTimeDelta": {
+            "min": -15,
+            "p10": -7,
+            "p50": 14,
+            "p90": 37,
+            "max": 41,
+            "mean": 15.067
+          },
+          "wins": 21,
+          "losses": 8,
+          "ties": 1,
+          "worst": {
+            "seed": 10020,
+            "delaySeed": 90020,
+            "profile": "dispersed"
+          }
+        }
+      }
+    },
+    "peak": {
+      "pairs": 10,
+      "byPolicy": {
+        "normal": {
+          "onTime": {
+            "min": 91,
+            "p10": 91,
+            "p50": 97,
+            "p90": 100,
+            "max": 102,
+            "mean": 96.7
+          },
+          "arrived": {
+            "min": 117,
+            "p10": 117,
+            "p50": 118,
+            "p90": 119,
+            "max": 119,
+            "mean": 118
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 2,
+            "max": 2,
+            "mean": 1.4
+          },
+          "meanWait": {
+            "min": 337.09166666666664,
+            "p10": 337.09166666666664,
+            "p50": 382.2583333333333,
+            "p90": 414.65833333333336,
+            "max": 418.4583333333333,
+            "mean": 385.536
+          },
+          "worstWait": {
+            "min": 744.8571428571429,
+            "p10": 744.8571428571429,
+            "p50": 884.875,
+            "p90": 1465,
+            "max": 1581,
+            "mean": 1022.409
+          }
+        },
+        "closure": {
+          "onTime": {
+            "min": 5,
+            "p10": 5,
+            "p50": 11,
+            "p90": 15,
+            "max": 15,
+            "mean": 11
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 119,
+            "max": 119,
+            "mean": 117.1
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 3,
+            "max": 3,
+            "mean": 1.7
+          },
+          "meanWait": {
+            "min": 452.60833333333335,
+            "p10": 452.60833333333335,
+            "p50": 543.55,
+            "p90": 607.675,
+            "max": 641.6166666666667,
+            "mean": 544.388
+          },
+          "worstWait": {
+            "min": 1177.2,
+            "p10": 1177.2,
+            "p50": 1329,
+            "p90": 1432.142857142857,
+            "max": 1432.5,
+            "mean": 1337.244
+          }
+        },
+        "busiest": {
+          "onTime": {
+            "min": 51,
+            "p10": 51,
+            "p50": 54,
+            "p90": 56,
+            "max": 58,
+            "mean": 53.8
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 119,
+            "max": 119,
+            "mean": 117.1
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 3,
+            "max": 3,
+            "mean": 1.7
+          },
+          "meanWait": {
+            "min": 358.3,
+            "p10": 358.3,
+            "p50": 445.625,
+            "p90": 510.7416666666667,
+            "max": 530.4416666666667,
+            "mean": 451.758
+          },
+          "worstWait": {
+            "min": 832,
+            "p10": 832,
+            "p50": 1114,
+            "p90": 1260.7142857142858,
+            "max": 1495.5,
+            "mean": 1108.923
+          }
+        },
+        "optimised": {
+          "onTime": {
+            "min": 45,
+            "p10": 45,
+            "p50": 51,
+            "p90": 55,
+            "max": 59,
+            "mean": 51.3
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 119,
+            "max": 119,
+            "mean": 117.1
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 3,
+            "max": 3,
+            "mean": 1.7
+          },
+          "meanWait": {
+            "min": 426.14166666666665,
+            "p10": 426.14166666666665,
+            "p50": 490.1166666666667,
+            "p90": 560.1166666666667,
+            "max": 576.3583333333333,
+            "mean": 493.938
+          },
+          "worstWait": {
+            "min": 1037,
+            "p10": 1037,
+            "p50": 1124.3,
+            "p90": 1504.875,
+            "max": 1755,
+            "mean": 1242.251
+          }
+        },
+        "visitor": {
+          "onTime": {
+            "min": 13,
+            "p10": 13,
+            "p50": 15,
+            "p90": 22,
+            "max": 22,
+            "mean": 17.1
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 119,
+            "max": 119,
+            "mean": 117.1
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 3,
+            "max": 3,
+            "mean": 1.7
+          },
+          "meanWait": {
+            "min": 520.2666666666667,
+            "p10": 520.2666666666667,
+            "p50": 594.65,
+            "p90": 662.1333333333333,
+            "max": 682.4916666666667,
+            "mean": 604.752
+          },
+          "worstWait": {
+            "min": 915.375,
+            "p10": 915.375,
+            "p50": 991.5714285714286,
+            "p90": 1051.6,
+            "max": 1096.125,
+            "mean": 1003.459
+          }
+        }
+      },
+      "optimisedMinus": {
+        "normal": {
+          "onTimeDelta": {
+            "min": -53,
+            "p10": -53,
+            "p50": -48,
+            "p90": -39,
+            "max": -38,
+            "mean": -45.4
+          },
+          "wins": 0,
+          "losses": 10,
+          "ties": 0,
+          "worst": {
+            "seed": 10010,
+            "delaySeed": 90010,
+            "profile": "peak"
+          }
+        },
+        "closure": {
+          "onTimeDelta": {
+            "min": 33,
+            "p10": 33,
+            "p50": 40,
+            "p90": 45,
+            "max": 48,
+            "mean": 40.3
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10007,
+            "delaySeed": 90007,
+            "profile": "peak"
+          }
+        },
+        "busiest": {
+          "onTimeDelta": {
+            "min": -7,
+            "p10": -7,
+            "p50": -3,
+            "p90": 1,
+            "max": 2,
+            "mean": -2.5
+          },
+          "wins": 3,
+          "losses": 6,
+          "ties": 1,
+          "worst": {
+            "seed": 10007,
+            "delaySeed": 90007,
+            "profile": "peak"
+          }
+        },
+        "visitor": {
+          "onTimeDelta": {
+            "min": 28,
+            "p10": 28,
+            "p50": 34,
+            "p90": 39,
+            "max": 41,
+            "mean": 34.2
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10010,
+            "delaySeed": 90010,
+            "profile": "peak"
+          }
+        }
+      }
+    },
+    "dispersed": {
+      "pairs": 10,
+      "byPolicy": {
+        "normal": {
+          "onTime": {
+            "min": 91,
+            "p10": 91,
+            "p50": 99,
+            "p90": 107,
+            "max": 107,
+            "mean": 99.4
+          },
+          "arrived": {
+            "min": 105,
+            "p10": 105,
+            "p50": 109,
+            "p90": 115,
+            "max": 115,
+            "mean": 109.6
+          },
+          "waiting": {
+            "min": 3,
+            "p10": 3,
+            "p50": 5,
+            "p90": 10,
+            "max": 10,
+            "mean": 5.8
+          },
+          "meanWait": {
+            "min": 299.9916666666667,
+            "p10": 299.9916666666667,
+            "p50": 316.625,
+            "p90": 332.19166666666666,
+            "max": 334.59166666666664,
+            "mean": 317.678
+          },
+          "worstWait": {
+            "min": 395,
+            "p10": 395,
+            "p50": 592,
+            "p90": 719,
+            "max": 751.1428571428571,
+            "mean": 606.589
+          }
+        },
+        "closure": {
+          "onTime": {
+            "min": 5,
+            "p10": 5,
+            "p50": 9,
+            "p90": 14,
+            "max": 21,
+            "mean": 10.3
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 93,
+            "p50": 99,
+            "p90": 104,
+            "max": 105,
+            "mean": 99.9
+          },
+          "waiting": {
+            "min": 5,
+            "p10": 5,
+            "p50": 11,
+            "p90": 14,
+            "max": 16,
+            "mean": 11.6
+          },
+          "meanWait": {
+            "min": 351.05,
+            "p10": 351.05,
+            "p50": 402.48333333333335,
+            "p90": 416.95,
+            "max": 420.98333333333335,
+            "mean": 391.719
+          },
+          "worstWait": {
+            "min": 737.3333333333334,
+            "p10": 737.3333333333334,
+            "p50": 833.7,
+            "p90": 1125,
+            "max": 1307.5,
+            "mean": 919.745
+          }
+        },
+        "busiest": {
+          "onTime": {
+            "min": 16,
+            "p10": 16,
+            "p50": 20,
+            "p90": 23,
+            "max": 32,
+            "mean": 20.7
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 93,
+            "p50": 99,
+            "p90": 104,
+            "max": 105,
+            "mean": 99.9
+          },
+          "waiting": {
+            "min": 5,
+            "p10": 5,
+            "p50": 11,
+            "p90": 14,
+            "max": 16,
+            "mean": 11.6
+          },
+          "meanWait": {
+            "min": 334.84166666666664,
+            "p10": 334.84166666666664,
+            "p50": 387.3,
+            "p90": 405.45,
+            "max": 417.15833333333336,
+            "mean": 382.263
+          },
+          "worstWait": {
+            "min": 720,
+            "p10": 720,
+            "p50": 823,
+            "p90": 1125,
+            "max": 1307.5,
+            "mean": 915.667
+          }
+        },
+        "optimised": {
+          "onTime": {
+            "min": 14,
+            "p10": 14,
+            "p50": 17,
+            "p90": 24,
+            "max": 26,
+            "mean": 18.5
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 93,
+            "p50": 99,
+            "p90": 104,
+            "max": 105,
+            "mean": 99.9
+          },
+          "waiting": {
+            "min": 5,
+            "p10": 5,
+            "p50": 11,
+            "p90": 14,
+            "max": 16,
+            "mean": 11.6
+          },
+          "meanWait": {
+            "min": 355.69166666666666,
+            "p10": 355.69166666666666,
+            "p50": 394,
+            "p90": 435.9583333333333,
+            "max": 436.075,
+            "mean": 399.645
+          },
+          "worstWait": {
+            "min": 689.8,
+            "p10": 689.8,
+            "p50": 825.4285714285714,
+            "p90": 1125,
+            "max": 1307.5,
+            "mean": 902.766
+          }
+        },
+        "visitor": {
+          "onTime": {
+            "min": 15,
+            "p10": 15,
+            "p50": 23,
+            "p90": 30,
+            "max": 31,
+            "mean": 23.1
+          },
+          "arrived": {
+            "min": 93,
+            "p10": 93,
+            "p50": 99,
+            "p90": 104,
+            "max": 105,
+            "mean": 99.9
+          },
+          "waiting": {
+            "min": 5,
+            "p10": 5,
+            "p50": 11,
+            "p90": 14,
+            "max": 16,
+            "mean": 11.6
+          },
+          "meanWait": {
+            "min": 371.84166666666664,
+            "p10": 371.84166666666664,
+            "p50": 414.925,
+            "p90": 438.73333333333335,
+            "max": 458.45,
+            "mean": 414.644
+          },
+          "worstWait": {
+            "min": 749.75,
+            "p10": 749.75,
+            "p50": 876.8571428571429,
+            "p90": 1125,
+            "max": 1307.5,
+            "mean": 938.717
+          }
+        }
+      },
+      "optimisedMinus": {
+        "normal": {
+          "onTimeDelta": {
+            "min": -92,
+            "p10": -92,
+            "p50": -83,
+            "p90": -73,
+            "max": -68,
+            "mean": -80.9
+          },
+          "wins": 0,
+          "losses": 10,
+          "ties": 0,
+          "worst": {
+            "seed": 10017,
+            "delaySeed": 90017,
+            "profile": "dispersed"
+          }
+        },
+        "closure": {
+          "onTimeDelta": {
+            "min": 3,
+            "p10": 3,
+            "p50": 8,
+            "p90": 11,
+            "max": 12,
+            "mean": 8.2
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10029,
+            "delaySeed": 90029,
+            "profile": "dispersed"
+          }
+        },
+        "busiest": {
+          "onTimeDelta": {
+            "min": -8,
+            "p10": -8,
+            "p50": -3,
+            "p90": 1,
+            "max": 3,
+            "mean": -2.2
+          },
+          "wins": 3,
+          "losses": 6,
+          "ties": 1,
+          "worst": {
+            "seed": 10029,
+            "delaySeed": 90029,
+            "profile": "dispersed"
+          }
+        },
+        "visitor": {
+          "onTimeDelta": {
+            "min": -15,
+            "p10": -15,
+            "p50": -5,
+            "p90": 0,
+            "max": 1,
+            "mean": -4.6
+          },
+          "wins": 1,
+          "losses": 8,
+          "ties": 1,
+          "worst": {
+            "seed": 10020,
+            "delaySeed": 90020,
+            "profile": "dispersed"
+          }
+        }
+      }
+    },
+    "outlying": {
+      "pairs": 10,
+      "byPolicy": {
+        "normal": {
+          "onTime": {
+            "min": 111,
+            "p10": 111,
+            "p50": 114,
+            "p90": 117,
+            "max": 118,
+            "mean": 114.6
+          },
+          "arrived": {
+            "min": 115,
+            "p10": 115,
+            "p50": 118,
+            "p90": 119,
+            "max": 119,
+            "mean": 117.5
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 1,
+            "p90": 2,
+            "max": 3,
+            "mean": 1.6
+          },
+          "meanWait": {
+            "min": 297.025,
+            "p10": 297.025,
+            "p50": 320.8666666666667,
+            "p90": 342.14166666666665,
+            "max": 344.55833333333334,
+            "mean": 320.171
+          },
+          "worstWait": {
+            "min": 386.6666666666667,
+            "p10": 386.6666666666667,
+            "p50": 479.77777777777777,
+            "p90": 573,
+            "max": 754.0666666666667,
+            "mean": 513.628
+          }
+        },
+        "closure": {
+          "onTime": {
+            "min": 42,
+            "p10": 42,
+            "p50": 58,
+            "p90": 62,
+            "max": 63,
+            "mean": 57.1
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 118,
+            "max": 119,
+            "mean": 116.9
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 2,
+            "p90": 4,
+            "max": 5,
+            "mean": 2.6
+          },
+          "meanWait": {
+            "min": 431.14166666666665,
+            "p10": 431.14166666666665,
+            "p50": 447.39166666666665,
+            "p90": 546.75,
+            "max": 562.6166666666667,
+            "mean": 470.994
+          },
+          "worstWait": {
+            "min": 749.6,
+            "p10": 749.6,
+            "p50": 771.8888888888889,
+            "p90": 999.4285714285714,
+            "max": 1362,
+            "mean": 881.221
+          }
+        },
+        "busiest": {
+          "onTime": {
+            "min": 75,
+            "p10": 75,
+            "p50": 80,
+            "p90": 84,
+            "max": 87,
+            "mean": 80.2
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 118,
+            "max": 119,
+            "mean": 116.9
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 2,
+            "p90": 4,
+            "max": 5,
+            "mean": 2.6
+          },
+          "meanWait": {
+            "min": 394.44166666666666,
+            "p10": 394.44166666666666,
+            "p50": 417.80833333333334,
+            "p90": 470.78333333333336,
+            "max": 478.025,
+            "mean": 430.164
+          },
+          "worstWait": {
+            "min": 751.0909090909091,
+            "p10": 751.0909090909091,
+            "p50": 802.0555555555555,
+            "p90": 1080.75,
+            "max": 1158,
+            "mean": 872.753
+          }
+        },
+        "optimised": {
+          "onTime": {
+            "min": 80,
+            "p10": 80,
+            "p50": 91,
+            "p90": 94,
+            "max": 95,
+            "mean": 90.1
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 118,
+            "max": 119,
+            "mean": 116.9
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 2,
+            "p90": 4,
+            "max": 5,
+            "mean": 2.6
+          },
+          "meanWait": {
+            "min": 437.93333333333334,
+            "p10": 437.93333333333334,
+            "p50": 465.06666666666666,
+            "p90": 520.875,
+            "max": 554.7833333333333,
+            "mean": 477.699
+          },
+          "worstWait": {
+            "min": 877.0625,
+            "p10": 877.0625,
+            "p50": 1130,
+            "p90": 1272,
+            "max": 1345.5,
+            "mean": 1148.398
+          }
+        },
+        "visitor": {
+          "onTime": {
+            "min": 66,
+            "p10": 66,
+            "p50": 74,
+            "p90": 82,
+            "max": 85,
+            "mean": 74.5
+          },
+          "arrived": {
+            "min": 114,
+            "p10": 114,
+            "p50": 117,
+            "p90": 118,
+            "max": 119,
+            "mean": 116.9
+          },
+          "waiting": {
+            "min": 1,
+            "p10": 1,
+            "p50": 2,
+            "p90": 4,
+            "max": 5,
+            "mean": 2.6
+          },
+          "meanWait": {
+            "min": 463.0083333333333,
+            "p10": 463.0083333333333,
+            "p50": 481.275,
+            "p90": 548.9833333333333,
+            "max": 554.9916666666667,
+            "mean": 498.136
+          },
+          "worstWait": {
+            "min": 770,
+            "p10": 770,
+            "p50": 856.75,
+            "p90": 933.3333333333334,
+            "max": 985.5,
+            "mean": 869.758
+          }
+        }
+      },
+      "optimisedMinus": {
+        "normal": {
+          "onTimeDelta": {
+            "min": -33,
+            "p10": -33,
+            "p50": -23,
+            "p90": -19,
+            "max": -18,
+            "mean": -24.5
+          },
+          "wins": 0,
+          "losses": 10,
+          "ties": 0,
+          "worst": {
+            "seed": 10030,
+            "delaySeed": 90030,
+            "profile": "outlying"
+          }
+        },
+        "closure": {
+          "onTimeDelta": {
+            "min": 27,
+            "p10": 27,
+            "p50": 31,
+            "p90": 38,
+            "max": 42,
+            "mean": 33
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10018,
+            "delaySeed": 90018,
+            "profile": "outlying"
+          }
+        },
+        "busiest": {
+          "onTimeDelta": {
+            "min": 2,
+            "p10": 2,
+            "p50": 10,
+            "p90": 15,
+            "max": 16,
+            "mean": 9.9
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10030,
+            "delaySeed": 90030,
+            "profile": "outlying"
+          }
+        },
+        "visitor": {
+          "onTimeDelta": {
+            "min": 9,
+            "p10": 9,
+            "p50": 14,
+            "p90": 22,
+            "max": 22,
+            "mean": 15.6
+          },
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "worst": {
+            "seed": 10027,
+            "delaySeed": 90027,
+            "profile": "outlying"
+          }
+        }
+      }
+    }
+  },
+  "heldOut": [
+    {
+      "seed": 10001,
+      "delaySeed": 90001,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 91,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 410.625,
+          "worstWait": 1011.75,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 5,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 641.6166666666667,
+          "worstWait": 1300.75,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 51,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 530.4416666666667,
+          "worstWait": 1114,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 53,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 501.90833333333336,
+          "worstWait": 1124.3,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 682.4916666666667,
+          "worstWait": 1047.857142857143,
+          "worstStop": "18055"
+        }
+      }
+    },
+    {
+      "seed": 10002,
+      "delaySeed": 90002,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 107,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 319.55,
+          "worstWait": 625,
+          "worstStop": "18104"
+        },
+        "closure": {
+          "onTime": 9,
+          "arrived": 102,
+          "waiting": 12,
+          "meanWait": 409.03333333333336,
+          "worstWait": 864.5,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 16,
+          "arrived": 102,
+          "waiting": 12,
+          "meanWait": 405.45,
+          "worstWait": 816.5,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 17,
+          "arrived": 102,
+          "waiting": 12,
+          "meanWait": 419.0083333333333,
+          "worstWait": 809.8,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 16,
+          "arrived": 102,
+          "waiting": 12,
+          "meanWait": 429.1,
+          "worstWait": 846.5,
+          "worstStop": "19684"
+        }
+      }
+    },
+    {
+      "seed": 10003,
+      "delaySeed": 90003,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 112,
+          "arrived": 115,
+          "waiting": 2,
+          "meanWait": 320.8666666666667,
+          "worstWait": 501.3333333333333,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 60,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 444.40833333333336,
+          "worstWait": 759.0526315789474,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 75,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 421.19166666666666,
+          "worstWait": 759.0526315789474,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 91,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 486.44166666666666,
+          "worstWait": 1146.5,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 78,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 473.3,
+          "worstWait": 786.5,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10004,
+      "delaySeed": 90004,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 100,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 337.09166666666664,
+          "worstWait": 744.8571428571429,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 11,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 480.7583333333333,
+          "worstWait": 1177.2,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 54,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 358.3,
+          "worstWait": 832,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 55,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 469.34166666666664,
+          "worstWait": 1106,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 19,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 594.65,
+          "worstWait": 1006.8571428571429,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10005,
+      "delaySeed": 90005,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 100,
+          "arrived": 112,
+          "waiting": 5,
+          "meanWait": 331.675,
+          "worstWait": 751.1428571428571,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 7,
+          "arrived": 99,
+          "waiting": 11,
+          "meanWait": 420.98333333333335,
+          "worstWait": 1019.75,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 16,
+          "arrived": 99,
+          "waiting": 11,
+          "meanWait": 417.15833333333336,
+          "worstWait": 1019.75,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 16,
+          "arrived": 99,
+          "waiting": 11,
+          "meanWait": 436.075,
+          "worstWait": 1019.75,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 23,
+          "arrived": 99,
+          "waiting": 11,
+          "meanWait": 438.73333333333335,
+          "worstWait": 1042.5,
+          "worstStop": "19693"
+        }
+      }
+    },
+    {
+      "seed": 10006,
+      "delaySeed": 90006,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 118,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 303.89166666666665,
+          "worstWait": 569.6,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 62,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 443.45,
+          "worstWait": 999.3333333333334,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 80,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 394.44166666666666,
+          "worstWait": 802.0555555555555,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 93,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 442.4166666666667,
+          "worstWait": 1130,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 74,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 477.925,
+          "worstWait": 933.3333333333334,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10007,
+      "delaySeed": 90007,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 95,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 391.10833333333335,
+          "worstWait": 872.0769230769231,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 14,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 536.2,
+          "worstWait": 1382.8,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 54,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 487.025,
+          "worstWait": 1236.1,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 47,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 465.525,
+          "worstWait": 1037,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 17,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 608.4083333333333,
+          "worstWait": 953.5,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10008,
+      "delaySeed": 90008,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 100,
+          "arrived": 106,
+          "waiting": 7,
+          "meanWait": 299.9916666666667,
+          "worstWait": 575,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 10,
+          "arrived": 97,
+          "waiting": 11,
+          "meanWait": 361.43333333333334,
+          "worstWait": 788.4,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 20,
+          "arrived": 97,
+          "waiting": 11,
+          "meanWait": 353.68333333333334,
+          "worstWait": 871.8,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 17,
+          "arrived": 97,
+          "waiting": 11,
+          "meanWait": 363.8833333333333,
+          "worstWait": 689.8,
+          "worstStop": "19684"
+        },
+        "visitor": {
+          "onTime": 22,
+          "arrived": 97,
+          "waiting": 11,
+          "meanWait": 382.5416666666667,
+          "worstWait": 761.8,
+          "worstStop": "19684"
+        }
+      }
+    },
+    {
+      "seed": 10009,
+      "delaySeed": 90009,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 117,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 297.025,
+          "worstWait": 386.6666666666667,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 60,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 447.39166666666665,
+          "worstWait": 771.8888888888889,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 82,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 417.1333333333333,
+          "worstWait": 771.8888888888889,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 94,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 469.0083333333333,
+          "worstWait": 1156.6666666666667,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 82,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 485.9916666666667,
+          "worstWait": 817.75,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10010,
+      "delaySeed": 90010,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 99,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 365.94166666666666,
+          "worstWait": 884.875,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 12,
+          "arrived": 116,
+          "waiting": 3,
+          "meanWait": 452.60833333333335,
+          "worstWait": 1303.25,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 52,
+          "arrived": 116,
+          "waiting": 3,
+          "meanWait": 433.26666666666665,
+          "worstWait": 1229.375,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 46,
+          "arrived": 116,
+          "waiting": 3,
+          "meanWait": 426.14166666666665,
+          "worstWait": 1086.3333333333333,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 18,
+          "arrived": 116,
+          "waiting": 3,
+          "meanWait": 520.2666666666667,
+          "worstWait": 915.375,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10011,
+      "delaySeed": 90011,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 91,
+          "arrived": 109,
+          "waiting": 3,
+          "meanWait": 334.59166666666664,
+          "worstWait": 719,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 12,
+          "arrived": 104,
+          "waiting": 5,
+          "meanWait": 402.75,
+          "worstWait": 833.7,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 22,
+          "arrived": 104,
+          "waiting": 5,
+          "meanWait": 390.075,
+          "worstWait": 823,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 23,
+          "arrived": 104,
+          "waiting": 5,
+          "meanWait": 396.01666666666665,
+          "worstWait": 874.8,
+          "worstStop": "18055"
+        },
+        "visitor": {
+          "onTime": 24,
+          "arrived": 104,
+          "waiting": 5,
+          "meanWait": 423.8,
+          "worstWait": 841.1,
+          "worstStop": "19684"
+        }
+      }
+    },
+    {
+      "seed": 10012,
+      "delaySeed": 90012,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 113,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 342.14166666666665,
+          "worstWait": 479.77777777777777,
+          "worstStop": "17906"
+        },
+        "closure": {
+          "onTime": 63,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 450.275,
+          "worstWait": 763.8125,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 87,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 417.80833333333334,
+          "worstWait": 763.8125,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 91,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 483.6666666666667,
+          "worstWait": 877.0625,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 69,
+          "arrived": 117,
+          "waiting": 2,
+          "meanWait": 526.5,
+          "worstWait": 889.5,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10013,
+      "delaySeed": 90013,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 93,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 418.4583333333333,
+          "worstWait": 1465,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 7,
+          "arrived": 116,
+          "waiting": 1,
+          "meanWait": 489.59166666666664,
+          "worstWait": 1358,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 52,
+          "arrived": 116,
+          "waiting": 1,
+          "meanWait": 381.60833333333335,
+          "worstWait": 889.6666666666666,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 45,
+          "arrived": 116,
+          "waiting": 1,
+          "meanWait": 560.1166666666667,
+          "worstWait": 1504.875,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 116,
+          "waiting": 1,
+          "meanWait": 567.8833333333333,
+          "worstWait": 1096.125,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10014,
+      "delaySeed": 90014,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 99,
+          "arrived": 109,
+          "waiting": 4,
+          "meanWait": 316.625,
+          "worstWait": 607,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 14,
+          "arrived": 100,
+          "waiting": 10,
+          "meanWait": 351.05,
+          "worstWait": 820.5714285714286,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 23,
+          "arrived": 100,
+          "waiting": 10,
+          "meanWait": 334.84166666666664,
+          "worstWait": 808.2857142857143,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 26,
+          "arrived": 100,
+          "waiting": 10,
+          "meanWait": 355.69166666666666,
+          "worstWait": 825.4285714285714,
+          "worstStop": "19684"
+        },
+        "visitor": {
+          "onTime": 30,
+          "arrived": 100,
+          "waiting": 10,
+          "meanWait": 371.84166666666664,
+          "worstWait": 876.8571428571429,
+          "worstStop": "19684"
+        }
+      }
+    },
+    {
+      "seed": 10015,
+      "delaySeed": 90015,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 114,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 303.7,
+          "worstWait": 554.3333333333334,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 53,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 453.69166666666666,
+          "worstWait": 826,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 80,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 413.0083333333333,
+          "worstWait": 826,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 95,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 459.21666666666664,
+          "worstWait": 1179,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 73,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 481.275,
+          "worstWait": 819,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10016,
+      "delaySeed": 90016,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 102,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 362.6333333333333,
+          "worstWait": 1043.4,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 13,
+          "arrived": 114,
+          "waiting": 3,
+          "meanWait": 607.675,
+          "worstWait": 1321.8,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 55,
+          "arrived": 114,
+          "waiting": 3,
+          "meanWait": 489.93333333333334,
+          "worstWait": 1118.4545454545455,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 54,
+          "arrived": 114,
+          "waiting": 3,
+          "meanWait": 490.1166666666667,
+          "worstWait": 1101,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 114,
+          "waiting": 3,
+          "meanWait": 662.1333333333333,
+          "worstWait": 984.2,
+          "worstStop": "19684"
+        }
+      }
+    },
+    {
+      "seed": 10017,
+      "delaySeed": 90017,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 107,
+          "arrived": 115,
+          "waiting": 3,
+          "meanWait": 301.18333333333334,
+          "worstWait": 561,
+          "worstStop": "18104"
+        },
+        "closure": {
+          "onTime": 5,
+          "arrived": 99,
+          "waiting": 14,
+          "meanWait": 416.95,
+          "worstWait": 773.2,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 19,
+          "arrived": 99,
+          "waiting": 14,
+          "meanWait": 403.1333333333333,
+          "worstWait": 720,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 15,
+          "arrived": 99,
+          "waiting": 14,
+          "meanWait": 428.53333333333336,
+          "worstWait": 710.75,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 99,
+          "waiting": 14,
+          "meanWait": 458.45,
+          "worstWait": 749.75,
+          "worstStop": "19693"
+        }
+      }
+    },
+    {
+      "seed": 10018,
+      "delaySeed": 90018,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 116,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 302.725,
+          "worstWait": 436.5,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 58,
+          "arrived": 117,
+          "waiting": 3,
+          "meanWait": 484.09166666666664,
+          "worstWait": 751.0909090909091,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 77,
+          "arrived": 117,
+          "waiting": 3,
+          "meanWait": 470.78333333333336,
+          "worstWait": 751.0909090909091,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 85,
+          "arrived": 117,
+          "waiting": 3,
+          "meanWait": 554.7833333333333,
+          "worstWait": 1120.5,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 69,
+          "arrived": 117,
+          "waiting": 3,
+          "meanWait": 554.9916666666667,
+          "worstWait": 927.25,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10019,
+      "delaySeed": 90019,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 98,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 363.125,
+          "worstWait": 875.8571428571429,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 15,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 552.1333333333333,
+          "worstWait": 1432.142857142857,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 58,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 456.68333333333334,
+          "worstWait": 1260.7142857142858,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 59,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 457.525,
+          "worstWait": 1170,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 22,
+          "arrived": 117,
+          "waiting": 1,
+          "meanWait": 600.7833333333333,
+          "worstWait": 991.5714285714286,
+          "worstStop": "19686"
+        }
+      }
+    },
+    {
+      "seed": 10020,
+      "delaySeed": 90020,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 99,
+          "arrived": 107,
+          "waiting": 10,
+          "meanWait": 322.275,
+          "worstWait": 702.25,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 7,
+          "arrived": 99,
+          "waiting": 16,
+          "meanWait": 402.48333333333335,
+          "worstWait": 737.3333333333334,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 21,
+          "arrived": 99,
+          "waiting": 16,
+          "meanWait": 387.3,
+          "worstWait": 737.3333333333334,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 14,
+          "arrived": 99,
+          "waiting": 16,
+          "meanWait": 394,
+          "worstWait": 737.3333333333334,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 29,
+          "arrived": 99,
+          "waiting": 16,
+          "meanWait": 404.85833333333335,
+          "worstWait": 908.6666666666666,
+          "worstStop": "19693"
+        }
+      }
+    },
+    {
+      "seed": 10021,
+      "delaySeed": 90021,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 111,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 344.55833333333334,
+          "worstWait": 754.0666666666667,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 61,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 431.14166666666665,
+          "worstWait": 830,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 80,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 409.40833333333336,
+          "worstWait": 830,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 93,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 437.93333333333334,
+          "worstWait": 1130,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 75,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 463.0083333333333,
+          "worstWait": 770,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10022,
+      "delaySeed": 90022,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 99,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 382.2583333333333,
+          "worstWait": 837.1666666666666,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 9,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 563.9416666666667,
+          "worstWait": 1432.5,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 52,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 510.7416666666667,
+          "worstWait": 1495.5,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 49,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 490.94166666666666,
+          "worstWait": 1281,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 632.775,
+          "worstWait": 1051.6,
+          "worstStop": "18055"
+        }
+      }
+    },
+    {
+      "seed": 10023,
+      "delaySeed": 90023,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 93,
+          "arrived": 106,
+          "waiting": 7,
+          "meanWait": 332.19166666666666,
+          "worstWait": 538.5,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 12,
+          "arrived": 101,
+          "waiting": 13,
+          "meanWait": 404.19166666666666,
+          "worstWait": 1307.5,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 22,
+          "arrived": 101,
+          "waiting": 13,
+          "meanWait": 392.78333333333336,
+          "worstWait": 1307.5,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 19,
+          "arrived": 101,
+          "waiting": 13,
+          "meanWait": 435.9583333333333,
+          "worstWait": 1307.5,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 26,
+          "arrived": 101,
+          "waiting": 13,
+          "meanWait": 414.925,
+          "worstWait": 1307.5,
+          "worstStop": "19693"
+        }
+      }
+    },
+    {
+      "seed": 10024,
+      "delaySeed": 90024,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 117,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 333.46666666666664,
+          "worstWait": 437.75,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 56,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 446.125,
+          "worstWait": 749.6,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 79,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 438.075,
+          "worstWait": 1080.75,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 85,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 465.06666666666666,
+          "worstWait": 1126.75,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 74,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 494.95,
+          "worstWait": 856.75,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10025,
+      "delaySeed": 90025,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 93,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 414.65833333333336,
+          "worstWait": 1581,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 15,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 575.8083333333333,
+          "worstWait": 1335,
+          "worstStop": "18055"
+        },
+        "busiest": {
+          "onTime": 56,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 445.625,
+          "worstWait": 974.75,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 51,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 576.3583333333333,
+          "worstWait": 1755,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 22,
+          "arrived": 119,
+          "waiting": 1,
+          "meanWait": 588.9166666666666,
+          "worstWait": 1009,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10026,
+      "delaySeed": 90026,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 95,
+          "arrived": 105,
+          "waiting": 10,
+          "meanWait": 306.23333333333335,
+          "worstWait": 592,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 6,
+          "arrived": 93,
+          "waiting": 14,
+          "meanWait": 383.275,
+          "worstWait": 1125,
+          "worstStop": "18055"
+        },
+        "busiest": {
+          "onTime": 16,
+          "arrived": 93,
+          "waiting": 14,
+          "meanWait": 383.7,
+          "worstWait": 1125,
+          "worstStop": "18055"
+        },
+        "optimised": {
+          "onTime": 14,
+          "arrived": 93,
+          "waiting": 14,
+          "meanWait": 392.25,
+          "worstWait": 1125,
+          "worstStop": "18055"
+        },
+        "visitor": {
+          "onTime": 15,
+          "arrived": 93,
+          "waiting": 14,
+          "meanWait": 420.96666666666664,
+          "worstWait": 1125,
+          "worstStop": "18055"
+        }
+      }
+    },
+    {
+      "seed": 10027,
+      "delaySeed": 90027,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 115,
+          "arrived": 116,
+          "waiting": 2,
+          "meanWait": 329.9916666666667,
+          "worstWait": 443.25,
+          "worstStop": "17906"
+        },
+        "closure": {
+          "onTime": 56,
+          "arrived": 114,
+          "waiting": 4,
+          "meanWait": 546.75,
+          "worstWait": 1362,
+          "worstStop": "19684"
+        },
+        "busiest": {
+          "onTime": 84,
+          "arrived": 114,
+          "waiting": 4,
+          "meanWait": 441.76666666666665,
+          "worstWait": 1158,
+          "worstStop": "19684"
+        },
+        "optimised": {
+          "onTime": 94,
+          "arrived": 114,
+          "waiting": 4,
+          "meanWait": 457.5833333333333,
+          "worstWait": 1272,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 85,
+          "arrived": 114,
+          "waiting": 4,
+          "meanWait": 474.43333333333334,
+          "worstWait": 912,
+          "worstStop": "19494"
+        }
+      }
+    },
+    {
+      "seed": 10028,
+      "delaySeed": 90028,
+      "profile": "peak",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 97,
+          "arrived": 118,
+          "waiting": 2,
+          "meanWait": 409.4583333333333,
+          "worstWait": 908.1111111111111,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 9,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 543.55,
+          "worstWait": 1329,
+          "worstStop": "19686"
+        },
+        "busiest": {
+          "onTime": 54,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 423.9583333333333,
+          "worstWait": 938.6666666666666,
+          "worstStop": "19686"
+        },
+        "optimised": {
+          "onTime": 54,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 501.40833333333336,
+          "worstWait": 1257,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 13,
+          "arrived": 118,
+          "waiting": 1,
+          "meanWait": 589.2083333333334,
+          "worstWait": 978.5,
+          "worstStop": "18055"
+        }
+      }
+    },
+    {
+      "seed": 10029,
+      "delaySeed": 90029,
+      "profile": "dispersed",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 103,
+          "arrived": 112,
+          "waiting": 6,
+          "meanWait": 312.4583333333333,
+          "worstWait": 395,
+          "worstStop": "18055"
+        },
+        "closure": {
+          "onTime": 21,
+          "arrived": 105,
+          "waiting": 10,
+          "meanWait": 365.0416666666667,
+          "worstWait": 927.5,
+          "worstStop": "19693"
+        },
+        "busiest": {
+          "onTime": 32,
+          "arrived": 105,
+          "waiting": 10,
+          "meanWait": 354.5,
+          "worstWait": 927.5,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 24,
+          "arrived": 105,
+          "waiting": 10,
+          "meanWait": 375.03333333333336,
+          "worstWait": 927.5,
+          "worstStop": "19693"
+        },
+        "visitor": {
+          "onTime": 31,
+          "arrived": 105,
+          "waiting": 10,
+          "meanWait": 401.225,
+          "worstWait": 927.5,
+          "worstStop": "19693"
+        }
+      }
+    },
+    {
+      "seed": 10030,
+      "delaySeed": 90030,
+      "profile": "outlying",
+      "count": 120,
+      "policies": {
+        "normal": {
+          "onTime": 113,
+          "arrived": 117,
+          "waiting": 3,
+          "meanWait": 323.34166666666664,
+          "worstWait": 573,
+          "worstStop": "19497"
+        },
+        "closure": {
+          "onTime": 42,
+          "arrived": 115,
+          "waiting": 5,
+          "meanWait": 562.6166666666667,
+          "worstWait": 999.4285714285714,
+          "worstStop": "18055"
+        },
+        "busiest": {
+          "onTime": 78,
+          "arrived": 115,
+          "waiting": 5,
+          "meanWait": 478.025,
+          "worstWait": 984.875,
+          "worstStop": "19693"
+        },
+        "optimised": {
+          "onTime": 80,
+          "arrived": 115,
+          "waiting": 5,
+          "meanWait": 520.875,
+          "worstWait": 1345.5,
+          "worstStop": "19494"
+        },
+        "visitor": {
+          "onTime": 66,
+          "arrived": 115,
+          "waiting": 5,
+          "meanWait": 548.9833333333333,
+          "worstWait": 985.5,
+          "worstStop": "19494"
+        }
+      }
+    }
+  ]
+}

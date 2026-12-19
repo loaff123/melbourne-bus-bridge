@@ -1,0 +1,420 @@
+{
+  "settings": {
+    "seed": 11,
+    "delaySeed": 19,
+    "profile": "peak",
+    "count": 120
+  },
+  "policy": "visitor",
+  "plan": [
+    {
+      "route": "north",
+      "dep": 26400
+    },
+    {
+      "route": "south",
+      "dep": 26640
+    }
+  ],
+  "person": {
+    "id": "P012",
+    "from": "19684",
+    "to": "19691",
+    "start": 25618,
+    "deadline": 26860
+  },
+  "events": [
+    {
+      "id": "P012",
+      "time": 25618,
+      "stop": "19684",
+      "action": "start",
+      "state": "waiting",
+      "platform": "Arts Precinct/St Kilda Rd #14"
+    },
+    {
+      "id": "P012",
+      "time": 25618,
+      "stop": "19684",
+      "action": "queue",
+      "state": "waiting",
+      "trip": "03-6--8-T5-146660804/0",
+      "route": "6",
+      "mode": "tram",
+      "index": 0,
+      "seq": 26,
+      "until": 25620,
+      "platform": "Arts Precinct/St Kilda Rd #14"
+    },
+    {
+      "id": "P012",
+      "time": 25638,
+      "stop": "19684",
+      "action": "board",
+      "state": "riding",
+      "trip": "03-6--8-T5-146660804/0",
+      "route": "6",
+      "mode": "tram",
+      "index": 0,
+      "seq": 26,
+      "to": "19685",
+      "platform": "Arts Precinct/St Kilda Rd #14",
+      "evidence": {
+        "origin": "GTFS",
+        "sourceId": "03-6--8-T5-146660804",
+        "call": {
+          "stop": "19684",
+          "seq": 26,
+          "arr": 25620,
+          "dep": 25620,
+          "pickup": true,
+          "dropoff": false
+        },
+        "sourceCall": {
+          "stop": "19684",
+          "seq": 26,
+          "arr": 25620,
+          "dep": 25620,
+          "pickup": true,
+          "dropoff": true
+        },
+        "delaySeconds": 18
+      }
+    },
+    {
+      "id": "P012",
+      "time": 25758,
+      "stop": "19685",
+      "action": "alight",
+      "state": "waiting",
+      "trip": "03-6--8-T5-146660804/0",
+      "route": "6",
+      "mode": "tram",
+      "index": 1,
+      "seq": 27,
+      "platform": "Flinders Street Station/Swanston St #13",
+      "evidence": {
+        "origin": "GTFS",
+        "sourceId": "03-6--8-T5-146660804",
+        "call": {
+          "stop": "19685",
+          "seq": 27,
+          "arr": 25740,
+          "dep": 25740,
+          "pickup": false,
+          "dropoff": true
+        },
+        "sourceCall": {
+          "stop": "19685",
+          "seq": 27,
+          "arr": 25740,
+          "dep": 25740,
+          "pickup": true,
+          "dropoff": true
+        },
+        "delaySeconds": 18
+      }
+    },
+    {
+      "id": "P012",
+      "time": 25758,
+      "stop": "19685",
+      "action": "queue",
+      "state": "waiting",
+      "trip": "bus-1-1",
+      "route": "north",
+      "mode": "bus",
+      "index": 0,
+      "seq": 1,
+      "until": 26400,
+      "platform": "Flinders Street Station/Swanston St #13"
+    },
+    {
+      "id": "P012",
+      "time": 26400,
+      "stop": "19685",
+      "action": "full",
+      "state": "waiting",
+      "trip": "bus-1-1",
+      "route": "north",
+      "mode": "bus",
+      "index": 0,
+      "seq": 1,
+      "platform": "Flinders Street Station/Swanston St #13",
+      "evidence": {
+        "origin": "assumed bus",
+        "sourceId": "bus-1-1",
+        "call": {
+          "stop": "19685",
+          "arr": 26380,
+          "dep": 26400,
+          "pickup": true,
+          "dropoff": false,
+          "seq": 1
+        },
+        "delaySeconds": 0
+      }
+    },
+    {
+      "id": "P012",
+      "time": 26400,
+      "stop": "19685",
+      "action": "walk",
+      "state": "walking",
+      "to": "18175",
+      "assumed": true,
+      "until": 26586,
+      "platform": "Flinders Street Station/Swanston St #13",
+      "evidence": {
+        "from": "19685",
+        "to": "18175",
+        "seconds": 186,
+        "assumed": true,
+        "metres": 114.3
+      }
+    },
+    {
+      "id": "P012",
+      "time": 26586,
+      "stop": "18175",
+      "action": "walk",
+      "state": "walking",
+      "to": "17850",
+      "assumed": true,
+      "until": 26802,
+      "platform": "Flinders Street Station/Flinders St #5",
+      "evidence": {
+        "from": "18175",
+        "to": "17850",
+        "seconds": 216,
+        "assumed": true,
+        "metres": 150.6
+      }
+    },
+    {
+      "id": "P012",
+      "time": 26802,
+      "stop": "17850",
+      "action": "queue",
+      "state": "waiting",
+      "trip": "03-57--8-T5-148798086",
+      "route": "57",
+      "mode": "tram",
+      "index": 0,
+      "seq": 1,
+      "until": 26820,
+      "platform": "Flinders Street Station/Elizabeth St #1"
+    },
+    {
+      "id": "P012",
+      "time": 26878,
+      "stop": "17850",
+      "action": "board",
+      "state": "riding",
+      "trip": "03-57--8-T5-148798086",
+      "route": "57",
+      "mode": "tram",
+      "index": 0,
+      "seq": 1,
+      "to": "17854",
+      "platform": "Flinders Street Station/Elizabeth St #1",
+      "evidence": {
+        "origin": "GTFS",
+        "sourceId": "03-57--8-T5-148798086",
+        "call": {
+          "stop": "17850",
+          "seq": 1,
+          "arr": 26820,
+          "dep": 26820,
+          "pickup": true,
+          "dropoff": true
+        },
+        "sourceCall": {
+          "stop": "17850",
+          "seq": 1,
+          "arr": 26820,
+          "dep": 26820,
+          "pickup": true,
+          "dropoff": true
+        },
+        "delaySeconds": 58
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27238,
+      "stop": "17854",
+      "action": "alight",
+      "state": "waiting",
+      "trip": "03-57--8-T5-148798086",
+      "route": "57",
+      "mode": "tram",
+      "index": 3,
+      "seq": 4,
+      "platform": "Melbourne Central Station/Elizabeth St #5",
+      "evidence": {
+        "origin": "GTFS",
+        "sourceId": "03-57--8-T5-148798086",
+        "call": {
+          "stop": "17854",
+          "seq": 4,
+          "arr": 27180,
+          "dep": 27180,
+          "pickup": true,
+          "dropoff": true
+        },
+        "sourceCall": {
+          "stop": "17854",
+          "seq": 4,
+          "arr": 27180,
+          "dep": 27180,
+          "pickup": true,
+          "dropoff": true
+        },
+        "delaySeconds": 58
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27238,
+      "stop": "17854",
+      "action": "walk",
+      "state": "walking",
+      "to": "19689",
+      "assumed": true,
+      "until": 27521,
+      "platform": "Melbourne Central Station/Elizabeth St #5",
+      "evidence": {
+        "from": "17854",
+        "to": "19689",
+        "seconds": 283,
+        "assumed": true,
+        "metres": 231.3
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27521,
+      "stop": "19689",
+      "action": "queue",
+      "state": "waiting",
+      "trip": "03-6--8-T5-146660334/1",
+      "route": "6",
+      "mode": "tram",
+      "index": 0,
+      "seq": 40,
+      "until": 27480,
+      "platform": "Melbourne Central Station/Swanston St #8"
+    },
+    {
+      "id": "P012",
+      "time": 27521,
+      "stop": "19689",
+      "action": "missed",
+      "state": "waiting",
+      "trip": "03-6--8-T5-146660334/1",
+      "route": "6",
+      "mode": "tram",
+      "index": 0,
+      "seq": 40,
+      "platform": "Melbourne Central Station/Swanston St #8",
+      "evidence": {
+        "origin": "GTFS",
+        "sourceId": "03-6--8-T5-146660334",
+        "call": {
+          "stop": "19689",
+          "seq": 40,
+          "arr": 27480,
+          "dep": 27480,
+          "pickup": true,
+          "dropoff": false
+        },
+        "sourceCall": {
+          "stop": "19689",
+          "seq": 40,
+          "arr": 27480,
+          "dep": 27480,
+          "pickup": true,
+          "dropoff": true
+        },
+        "delaySeconds": 14
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27521,
+      "stop": "19689",
+      "action": "queue",
+      "state": "waiting",
+      "trip": "bus-1-2",
+      "route": "north",
+      "mode": "bus",
+      "index": 3,
+      "seq": 4,
+      "until": 27770,
+      "platform": "Melbourne Central Station/Swanston St #8"
+    },
+    {
+      "id": "P012",
+      "time": 27770,
+      "stop": "19689",
+      "action": "board",
+      "state": "riding",
+      "trip": "bus-1-2",
+      "route": "north",
+      "mode": "bus",
+      "index": 3,
+      "seq": 4,
+      "to": "19691",
+      "platform": "Melbourne Central Station/Swanston St #8",
+      "evidence": {
+        "origin": "assumed bus",
+        "sourceId": "bus-1-2",
+        "call": {
+          "stop": "19689",
+          "arr": 27750,
+          "dep": 27770,
+          "pickup": true,
+          "dropoff": true,
+          "seq": 4
+        },
+        "delaySeconds": 0
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27845,
+      "stop": "19691",
+      "action": "alight",
+      "state": "waiting",
+      "trip": "bus-1-2",
+      "route": "north",
+      "mode": "bus",
+      "index": 4,
+      "seq": 5,
+      "platform": "RMIT University/Swanston St #7",
+      "evidence": {
+        "origin": "assumed bus",
+        "sourceId": "bus-1-2",
+        "call": {
+          "stop": "19691",
+          "arr": 27845,
+          "dep": 27845,
+          "pickup": false,
+          "dropoff": true,
+          "seq": 5
+        },
+        "delaySeconds": 0
+      }
+    },
+    {
+      "id": "P012",
+      "time": 27845,
+      "stop": "19691",
+      "action": "arrive",
+      "state": "arrived",
+      "onTime": false,
+      "platform": "RMIT University/Swanston St #7"
+    }
+  ]
+}
